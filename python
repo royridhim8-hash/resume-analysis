@@ -1,0 +1,8 @@
+import re
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+# Predefined skill set (you can expand this)
+SKILLS_DB = [
+    "python", "java", "machine learning", "deep learning",
+    "nlp", "data science", "s
